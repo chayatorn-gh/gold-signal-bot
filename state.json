@@ -1,6 +1,6 @@
 {
-  "last_processed_candle_time": "2026-12-15T22:30:00-05:00",
-  "updated_at_utc": "2026-12-16T03:52:54.216662",
+  "last_processed_candle_time": "2026-12-16T10:00:00-05:00",
+  "updated_at_utc": "2026-12-16T15:13:31.363339",
   "last_signal": {
     "signal_type": "SELL",
     "candle_time": "2026-09-25T11:00:00-04:00",
