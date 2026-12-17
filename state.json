@@ -1,6 +1,6 @@
 {
-  "last_processed_candle_time": "2026-12-17T04:15:00-05:00",
-  "updated_at_utc": "2026-12-17T09:29:36.882799",
+  "last_processed_candle_time": "2026-12-17T10:45:00-05:00",
+  "updated_at_utc": "2026-12-17T16:00:13.776921",
   "last_signal": {
     "signal_type": "SELL",
     "candle_time": "2026-09-25T11:00:00-04:00",
@@ -22,7 +22,7 @@
     "win_rate_pct": 46.3,
     "current_balance_usd": 1015.3
   },
-  "last_dashboard_signal": "hold",
+  "last_dashboard_signal": "sell",
   "last_confirmation": {
     "raw_signal": "BUY",
     "confirmed": false,
